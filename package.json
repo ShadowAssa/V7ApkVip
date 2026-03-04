@@ -1,0 +1,21 @@
+{
+  "name": "v7apkvip",
+  "displayName": "👑 V7 Config BloodStrike 👑",
+  "version": "1.0.7",
+  "description": "Built with APK Builder",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"test\""
+  },
+  "keywords": [
+    "cordova",
+    "android"
+  ],
+  "author": "APK Builder",
+  "license": "MIT",
+  "devDependencies": {},
+  "cordova": {
+    "platforms": [],
+    "plugins": {}
+  }
+}
